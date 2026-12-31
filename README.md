@@ -10,9 +10,8 @@ reuse rather than discard, patience over convenience
 let mut certifications: Vec<String> = vec![
     String::from("Splunk Enterprise Certified Architect"),
     String::from("Cribl Certified Admin - Stream"),
+    String::from("Cribl Certified Admin - Edge"),
 ];
-
-// TODO: certifications.push(String::from("Cribl Certified Admin - Edge"));
 ```
 [Verify them here](https://portfolio.cubemaster.de/certificates/)
 
